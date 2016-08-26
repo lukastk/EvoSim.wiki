@@ -1,6 +1,6 @@
 P100 project for my final year in Swedish high school. Evosim is a simulation of free agents within a selective and artificial environment. It's essentially a simulation of artifical life, more specifically the evolution neural networks in a selective environment. A second iteration of this simulation, meant to improve and build on the results of this project, can be found here: https://github.com/lukastk/flatlandia.
 
-The following text is the final project report I had to write to complete the course. For documentation on using the simulation, see https://github.com/lukastk/EvoSim/blob/master/EvoSim/EvoSim%20Documentation.docx.
+The following text is the final project report I had to write to complete the course. I wrote it quite a while ago, when I still lived in Stockholm, so please excuse the awkward English! For documentation on using the simulation, see https://github.com/lukastk/EvoSim/blob/master/EvoSim/EvoSim%20Documentation.docx.
 
 # EvoSim
 A simulation of free agents within a selective and artificial environment
