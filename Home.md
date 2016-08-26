@@ -1,5 +1,6 @@
 P100 project for my final year in Swedish high school. Evosim is a simulation of free agents within a selective and artificial environment. It's essentially a simulation of artifical life, more specifically the evolution neural networks in a selective environment. A second iteration of this simulation, meant to improve and build on the results of this project, can be found here: https://github.com/lukastk/flatlandia.
 
+The following text is the final project report I had to write to complete the course. For documentation on using the simulation, see https://github.com/lukastk/EvoSim/blob/master/EvoSim/EvoSim%20Documentation.docx.
 
 # EvoSim
 A simulation of free agents within a selective and artificial environment
@@ -89,15 +90,27 @@ http://www-genvagar.slu.se/ “Evolution” in Genvägar. Source location: http:
 http://www.dictionary.com/, "artificial life," in The Free On-line Dictionary of Computing. Source location: Denis Howe. http://dictionary.reference.com/browse/artificial life. Available:http://dictionary.reference.com. Accessed: April 18, 2012.
 
 ## Attachements
-Books
+
+### Books
+
 “Principles of neurology”. Publisher: McGraw-Hill, 1997. Authors: Raymond D. Adams, Maurice Victor, Allan H. Ropper
+
 “Artificial intelligence on the Commodore 64: make your micro think”. Publisher: Sunshine Books (1984). Authors: Keith & Steven Brain
+
 “Fuzzy neural network theory and application”. Publisher: World Scientific (2004). Authors: Puyin Liu, Hongxing Li
+
 “A Brief Introduction to Neural Networks” Publisher: No publisher (2007). Author: David Kriesel Source Location: http://www.dkriesel.com/
+
 “Origin of species” Publisher: Collectors Library (2004). Author: Charles Darwin Source Location: http://darwin-online.org.uk/
-Webpages
+
+### Webpages
+
 "Introduction to Neural Networks" in The University of Stirling (webpage: http://www.cs.stir.ac.uk/). Author: Prof. Leslie Smith. Source location: http://www.cs.stir.ac.uk/~lss/NNIntro/InvSlides.html
+
  “Evolution” in Genvägar (webpage: http://www-genvagar.slu.se/). Source location: http://www-genvagar.slu.se/lartext/larar5.htm
+
 “Neural Nets” in AI Junkie (webpage: http://www.ai-junkie.com/) Source location: http://www.ai-junkie.com/ann/evolved/nnt1.html
+
 “How the brain works” in How Stuff Works (webpage: http://www.howstuffworks.com) Authors: Craig Freudenrich, Ph.D. and Robynne Boyd. Source location: http://science.howstuffworks.com/environmental/life/human-biology/brain.htm
-“How the evolution works” in How Stuff Works (webpage: http://www.howstuffworks.com) Authors: Marshall Brain. Source location: http://science.howstuffworks.com/environmental/life/evolution/evolution.htm
+
+“How evolution works” in How Stuff Works (webpage: http://www.howstuffworks.com) Authors: Marshall Brain. Source location: http://science.howstuffworks.com/environmental/life/evolution/evolution.htm
