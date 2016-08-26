@@ -2,6 +2,10 @@ P100 project for my final year in Swedish high school. Evosim is a simulation of
 
 The following text is the final project report I had to write to complete the course. I wrote it quite a while ago, when I still lived in Stockholm, so please excuse the awkward English! For documentation on using the simulation, see https://github.com/lukastk/EvoSim/blob/master/EvoSim/EvoSim%20Documentation.docx.
 
+For videos of some results of the simulation, see:
+ - https://github.com/lukastk/EvoSim/blob/master/Videos/p100-%20EvoSim1.0.0.0%20-%20Simulation%2C%20first%2030%20seconds..mp4
+ - https://github.com/lukastk/EvoSim/blob/master/Videos/p100-%20EvoSim1.0.0.0%20-%20Simulation%2C%20after%20an%20hour.mp4
+
 # EvoSim
 A simulation of free agents within a selective and artificial environment
 
